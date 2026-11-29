@@ -14,5 +14,5 @@ window.CLUB = {
   demoFallback: false,  // keep false: a failed email must never fall back to a demo code
   demo: false,          // keep false for the real club. true = local test mode with no database
   version: '2.22.0',                           // raise this on every release
-  build: '2026-11-28'
+  build: '2026-11-29'
 };
